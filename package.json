@@ -1,0 +1,19 @@
+{
+  "name": "agentic-hire",
+  "version": "1.0.0",
+  "description": "Enterprise Autonomous AI Hiring Platform",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start": "node server/server.js",
+    "build": "npm --prefix server install",
+    "postinstall": "npm --prefix server install",
+    "start:server": "node server/server.js",
+    "start:client": "npm --prefix client start",
+    "build:client": "npm --prefix client install && npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
